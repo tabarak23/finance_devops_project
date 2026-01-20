@@ -198,3 +198,4 @@ To monitor the application, we use Prometheus and Grafana. These can be easily d
 ### Step 3: Explore Dashboards
 
 Grafana comes with pre-configured dashboards for Kubernetes monitoring. You can start exploring metrics for CPU, memory usage, request rate, and other Kubernetes and application metrics.
+# finance_devops_project
